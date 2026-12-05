@@ -136,6 +136,7 @@ export const site = {
   wins: [
     { src: "/media/athletes/team-champions.jpg", title: "42 Classic", detail: "Champions" },
     { src: "/media/athletes/team-fathers-day-pg-champions.jpg", title: "Perfect Game Father's Day Classic", detail: "Champions" },
+    { src: "/media/athletes/team-baseballface-cares-champions.jpg", title: "Baseballface Cares Tournament", detail: "Champions", pos: "center 62%" },
     { src: "/media/athletes/team-finalist.jpg", title: "Perfect Game Sunday Series", detail: "Finalist" },
     { src: "/media/athletes/team-pg-atlanta-fall-finalist.jpg", title: "Perfect Game Atlanta Fall Classic", detail: "Finalist" },
     { src: "/media/athletes/team-pg-summer-showdown-finalist.jpg", title: "Perfect Game Summer Showdown", detail: "Finalist", pos: "center 72%" },
