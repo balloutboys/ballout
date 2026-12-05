@@ -515,3 +515,13 @@ iframe[hidden] { display: none !important; }
 .look-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; margin-bottom: 24px; }
 @media (min-width: 761px) { .look-title { white-space: nowrap; } }
 @media (max-width: 760px) { .look-title { font-size: clamp(18px, 5.6vw, 28px); white-space: nowrap; } }
+
+/* Hardware Earned slideshow */
+.wins-show { position: relative; aspect-ratio: 16 / 9; max-height: 680px; width: 100%; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); touch-action: pan-y; }
+.win-slide { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity .8s ease; }
+.win-slide.on { opacity: 1; z-index: 1; }
+.win-slide img { width: 100%; height: 100%; object-fit: cover; }
+.win-slide figcaption { position: absolute; inset: auto 0 0 0; padding: 80px 28px 52px; background: linear-gradient(transparent, rgba(0,0,0,0.88)); display: grid; gap: 10px; justify-items: start; }
+.win-slide strong { font-family: var(--fh); font-weight: 800; font-style: italic; font-size: clamp(26px, 4vw, 48px); line-height: 1; text-transform: uppercase; }
+.wins-show .slides-arrow, .wins-show .slides-dots { z-index: 3; }
+@media (max-width: 760px) { .wins-show { aspect-ratio: 4 / 5; } .win-slide figcaption { padding: 60px 18px 44px; } }
