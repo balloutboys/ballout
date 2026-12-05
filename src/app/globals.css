@@ -525,4 +525,4 @@ iframe[hidden] { display: none !important; }
 .win-card h3 { font-size: 24px; margin: 0; line-height: 1.05; }
 .win-nav { display: flex; gap: 10px; }
 .win-nav .slides-arrow { position: static; transform: none; }
-@media (max-width: 760px) { .win-card { flex-basis: 78%; } }
+@media (max-width: 760px) { .win-row { gap: 12px; align-items: flex-start; } .win-card { flex-basis: 64%; min-width: 0; border-radius: 12px; } .win-card img { aspect-ratio: 16 / 10; } .win-card figcaption { padding: 10px 12px 12px; gap: 6px; } .win-card .pill { font-size: 10px; padding: 3px 8px; } .win-card h3 { font-size: 17px; } .win-nav .slides-arrow { width: 34px; height: 34px; font-size: 22px; } }
