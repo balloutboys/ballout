@@ -13,7 +13,7 @@ export default function Wins() {
           {site.wins.map((w) => (
             <figure key={w.src} className="win reveal">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={w.src} alt={`${w.title} team photo`} loading="lazy" />
+              <img src={w.src} alt={`${w.title} team photo`} loading="lazy" style={"pos" in w && w.pos ? { objectPosition: w.pos as string } : undefined} />
               <figcaption><span className="pill white">{w.detail}</span><strong>{w.title}</strong></figcaption>
             </figure>
           ))}

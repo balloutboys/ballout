@@ -12,7 +12,7 @@
 ## Business facts
 - Owner/coach: Coach Ned (Nedrick Flemister Jr.), Ball Out Boys, LLC, metro Atlanta, GA
 - Contact: info@balloutboysathletics.com · IG @trainwithneddy · TikTok @trainwithneddy6 · YouTube @BalloutboysAthletics
-- Stats: 150+ athletes trained, 15+ college commits, 5+ years coaching
+- Stats: 300+ athletes trained, 30+ college commits, 5+ years coaching
 - Brand colors: black/white with royal blue from the logo (see `src/app/globals.css` tokens)
 
 ## Where things live
