@@ -138,6 +138,8 @@ export const site = {
     { src: "/media/athletes/team-fathers-day-pg-champions.jpg", title: "Perfect Game Father's Day Classic", detail: "Champions" },
     { src: "/media/athletes/team-finalist.jpg", title: "Perfect Game Sunday Series", detail: "Finalist" },
     { src: "/media/athletes/team-pg-atlanta-fall-finalist.jpg", title: "Perfect Game Atlanta Fall Classic", detail: "Finalist" },
+    { src: "/media/athletes/team-pg-summer-showdown-finalist.jpg", title: "Perfect Game Summer Showdown", detail: "Finalist", pos: "center 72%" },
+    { src: "/media/athletes/team-pg-select-festival-finalist.jpg", title: "Perfect Game Select Festival", detail: "Finalist" },
   ],
 
   /** Sponsor logos shown on the home page. bg = tile color behind the logo. */
@@ -219,8 +221,8 @@ export const site = {
   },
 
   stats: [
-    { value: "150+", label: "Athletes trained" },
-    { value: "15+", label: "College commits" },
+    { value: "300+", label: "Athletes trained" },
+    { value: "30+", label: "College commits" },
     { value: "5+", label: "Years coaching" },
     { value: "ATL", label: "Metro Atlanta based" },
   ],
