@@ -3,7 +3,6 @@ import HighlightReel from "@/components/HighlightReel";
 import BookingApp from "@/components/BookingApp";
 import Founders from "@/components/Founders";
 import Partners from "@/components/Partners";
-import Wins from "@/components/Wins";
 import Reviews from "@/components/Reviews";
 import Testimonials from "@/components/Testimonials";
 import { CtaBand, Marquee } from "@/components/Blocks";
@@ -63,8 +62,6 @@ export default function Home() {
       <Testimonials />
 
       <Reviews ids={["steven", "karen", "matthew", "ismael", "jeremy", "larry"]} />
-
-      <Wins />
 
       <section className="section">
         <div className="wrap grid g2">
