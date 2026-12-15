@@ -191,7 +191,7 @@ export const site = {
    */
   vsl: {
     // In-season VSL: plays at the top of the Membership page.
-    membership: "",
+    membership: "https://youtu.be/4cnKOWIALp8",
     summer: "https://youtu.be/l7GpSgUfe7E",
   },
 
