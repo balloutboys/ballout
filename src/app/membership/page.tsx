@@ -14,13 +14,6 @@ export const metadata: Metadata = {
 };
 
 
-const pillars = [
-  { t: "Consistent development", d: "A structured development plan instead of random, occasional lessons." },
-  { t: "Complete athlete training", d: "Hitting, strength and conditioning, athletic performance, and mental development." },
-  { t: "Accountability", d: "Clear expectations, progress tracking, and consistent feedback." },
-  { t: "Community", d: "An environment surrounded by athletes who take their development seriously." },
-  { t: "Long-term growth", d: "Developing skills that translate into game performance, not just cage performance." },
-];
 export default function MembershipPage() {
   return (
     <>
@@ -59,21 +52,6 @@ export default function MembershipPage() {
               "Book and manage everything in the app",
               `Coaching from ${site.coach}, who has played the game at the pro level`,
             ]} />
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="wrap">
-          <div className="stack reveal" style={{ marginBottom: 36 }}>
-            <span className="eyebrow">Our philosophy · 5 pillars</span>
-            <h2 className="h-lg">Don&rsquo;t just take lessons. <span className="accent">Commit to development.</span></h2>
-            <p className="lead">BallOutBoys Athletics is built for serious athletes who want more than occasional instruction: a structured environment for continuous development, accountability, and measurable improvement.</p>
-          </div>
-          <div className="pillars">
-            {pillars.map((p, i) => (
-              <div key={p.t} className="card reveal"><div className="num">0{i + 1}</div><h3>{p.t}</h3><p>{p.d}</p></div>
-            ))}
           </div>
         </div>
       </section>
