@@ -4,7 +4,6 @@ import BookingApp from "@/components/BookingApp";
 import Founders from "@/components/Founders";
 import Partners from "@/components/Partners";
 import Reviews from "@/components/Reviews";
-import Testimonials from "@/components/Testimonials";
 import { CtaBand, Marquee } from "@/components/Blocks";
 import { Arrow, External } from "@/components/Icons";
 import { site } from "@/site.config";
@@ -59,7 +58,6 @@ export default function Home() {
         </div>
       </section>
 
-      <Testimonials />
 
       <Reviews ids={["steven", "karen", "matthew", "ismael", "jeremy", "larry"]} />
 

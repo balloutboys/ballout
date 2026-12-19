@@ -526,3 +526,7 @@ iframe[hidden] { display: none !important; }
 .win-nav { display: flex; gap: 10px; }
 .win-nav .slides-arrow { position: static; transform: none; }
 @media (max-width: 760px) { .win-row { gap: 12px; align-items: flex-start; } .win-card { flex-basis: 64%; min-width: 0; border-radius: 12px; } .win-card img { aspect-ratio: 16 / 10; } .win-card figcaption { padding: 10px 12px 12px; gap: 6px; } .win-card .pill { font-size: 10px; padding: 3px 8px; } .win-card h3 { font-size: 17px; } .win-nav .slides-arrow { width: 34px; height: 34px; font-size: 22px; } }
+.pillars { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.pillars .card h3 { font-size: 22px; }
+@media (max-width: 1100px) { .pillars { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) { .pillars { grid-template-columns: 1fr; } }
