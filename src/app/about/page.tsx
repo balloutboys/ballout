@@ -28,11 +28,7 @@ const values = [
 export default function AboutPage() {
   return (
     <>
-      <PageHead eyebrow="About us" title={<>Built by a player, <span className="accent">for players.</span></>} lead={`${site.name} is a baseball and softball player development program out of ${site.location}, founded by ${site.coach}.`}>
-        <div className="btn-row" style={{ marginTop: 26 }}>
-          <a href="/docs/balloutboys-membership-overview.pdf" download className="btn btn-primary">Download our program overview (PDF)</a>
-        </div>
-      </PageHead>
+      <PageHead eyebrow="About us" title={<>Built by a player, <span className="accent">for players.</span></>} lead={`${site.name} is a baseball and softball player development program out of ${site.location}, founded by ${site.coach}.`} />
 
       <section className="section">
         <div className="wrap split" style={{ alignItems: "start" }}>
