@@ -10,13 +10,6 @@ export const metadata: Metadata = {
   description: "The story behind BallOutBoys Athletics, a baseball and softball player development program in metro Atlanta.",
 };
 
-const pillars = [
-  { t: "Consistent development", d: "A structured development plan instead of random, occasional lessons." },
-  { t: "Complete athlete training", d: "Hitting, strength and conditioning, athletic performance, and mental development." },
-  { t: "Accountability", d: "Clear expectations, progress tracking, and consistent feedback." },
-  { t: "Community", d: "An environment surrounded by athletes who take their development seriously." },
-  { t: "Long-term growth", d: "Developing skills that translate into game performance, not just cage performance." },
-];
 
 const values = [
   { t: "Faith first", d: "Keep God first and hold unshakeable faith. Everything else is built on that." },
@@ -42,21 +35,6 @@ export default function AboutPage() {
             <p>When that chapter closed, it was time to come home to build BallOutBoys Athletics. Since then, BallOutBoys has coached athletes into colleges, premier high schools and top travel organizations.</p>
             <p>Today we&rsquo;re scaling, by the grace of God, to reach as many players as possible, building the foundation of an elite athlete through The Rotational Force Blueprint&trade;.</p>
             <p style={{ fontFamily: "var(--fh)", fontWeight: 800, fontStyle: "italic", fontSize: 28, textTransform: "uppercase", color: "#fff", lineHeight: 1.1 }}>&ldquo;{site.motto}&rdquo;</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="wrap">
-          <div className="stack reveal" style={{ marginBottom: 36 }}>
-            <span className="eyebrow">Our philosophy · 5 pillars</span>
-            <h2 className="h-lg">Don&rsquo;t just take lessons. <span className="accent">Commit to development.</span></h2>
-            <p className="lead">BallOutBoys Athletics is built for serious athletes who want more than occasional instruction: a structured environment for continuous development, accountability, and measurable improvement.</p>
-          </div>
-          <div className="pillars">
-            {pillars.map((p, i) => (
-              <div key={p.t} className="card reveal"><div className="num">0{i + 1}</div><h3>{p.t}</h3><p>{p.d}</p></div>
-            ))}
           </div>
         </div>
       </section>
