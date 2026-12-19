@@ -74,7 +74,7 @@ export default function SummerPage() {
         </div>
       </section>
 
-      <Testimonials summerOnly title={<>What parents <span className="accent">say</span></>} />
+      <Testimonials title={<>Hear it from <span className="accent">them</span></>} />
 
       <section className="section" id="reserve">
         <div className="wrap">
