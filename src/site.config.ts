@@ -29,7 +29,7 @@ export const site = {
 
   // Contact shown in the footer, Privacy Policy and Terms. Leave "" to hide.
   contactEmail: "info@balloutboysathletics.com",
-  contactPhone: "",
+  contactPhone: "470-506-9046",
 
   social: {
     instagram: "https://www.instagram.com/trainwithneddy/",
@@ -169,27 +169,20 @@ export const site = {
   /** Join popup (shows once a week per visitor). */
   popup: { image: "/media/merch/five-star-hoodie.jpg" },
 
-  /** Founders Membership offer. Hides automatically after the deadline (end of that day, ET). */
+  /** Founder Member grand-opening offer. Hides automatically after the deadline (end of that day, ET). */
   founders: {
     spots: 30,
     deadlineLabel: "Jan 31",
     deadline: "2027-01-31T23:59:59-05:00",
-    deadlineDetail: "Jan 31, 2027, or when 30 spots fill",
-    priceNow: "$299",
-    priceLater: "$350",
-    priceDetail: "per month for months 1–6, then $350/month",
-    deposit: "$50",
-    depositDetail: "Refundable deposit holds a spot and goes toward the first month",
     guarantee: "+5 MPH",
-    guaranteeText: "exit velo in 30 days, or the next month is free",
-    ages: "Ages 13 and up",
+    guaranteeText: "exit velo in your first 30 days",
     perks: [
-      "4 sessions a week",
-      "Groups of 8 or fewer",
-      "Retesting every 4 weeks",
-      "Ages 13 and up",
+      "4 one-hour small-group sessions a week",
+      "Strength, speed & hitting in groups of 5–8",
+      "Retest every 4 weeks: watch your numbers move",
+      "Baseball & softball · ages 13+ · in person or online",
     ],
-    fineprint: "30-Day Guarantee: +5 mph exit velo in 30 days, or the next month is free.",
+    fineprint: "Founder pricing requires a 6- or 12-month commitment; month-to-month is not eligible. *30-Day Exit Velo Guarantee: eligibility terms apply.",
   },
 
   /**
@@ -287,13 +280,12 @@ export const memberships: Membership[] = [
   {
     id: "0899e30e-0731-4cb5-944d-c53e7929b95b",
     name: "Founders Member Program",
-    blurb: "Open to the first 30 sign-ups. $299/month for months 1–6, then $350/month.",
-    body: "Founders pricing ends Jan 31, 2027, or when 30 spots fill. Hold a spot with a $50 refundable deposit that goes toward the first month. 30-Day Guarantee: +5 mph exit velo in 30 days, or the next month is free. Ages 13 and up.",
+    blurb: "Only 30 spots. Founder pricing plus the +5 MPH exit velo guarantee in your first 30 days.*",
+    body: "Be one of the first 30 athletes in. Lock in founder pricing on a 6- or 12-month commitment. Call for pricing.",
     features: [
-      "4 sessions a week",
-      "Groups of 8 or fewer",
-      "Retesting every 4 weeks",
-      "Ages 13 and up",
+      "Small-group training: strength, speed & hitting",
+      "Retest every 4 weeks to track your numbers",
+      "Everything managed in the BallOutBoys app",
     ],
   },
   {
@@ -347,7 +339,7 @@ export const booking: BookingOption[] = [
     summary: "Year-round small-group training in strength, speed and hitting, with a retest every 4 weeks.",
     includes: ["Groups of 5–8 athletes", "Retest every 4 weeks to track your numbers", "12 Month, 6 Month, Founders and Walk-On plans"],
     url: "https://beturrapp.com/join/balloutboys-athletics?package=0899e30e-0731-4cb5-944d-c53e7929b95b",
-    cta: "Hold a Founders spot",
+    cta: "Choose a membership",
   },
   {
     id: "advising",

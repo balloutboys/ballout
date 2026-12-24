@@ -15,9 +15,8 @@ export default function LinksPage() {
   const k = site.links;
   const groups: { name: string; items: L[] }[] = [
     { name: "Get started", items: [
-      { t: "Founders Membership", s: "Hold a spot with a $50 deposit · 300+ athletes trained", href: k.foundersDeposit, primary: true },
-      { t: "See membership plans", s: "Founders terms, guarantee and other plans", href: "/membership#plans" },
-      { t: "New Client Sign Up", s: "Hold a Founders spot with a $50 deposit", href: k.newClientSignup },
+      { t: "Memberships", s: "Choose your plan and see pricing", href: k.foundersDeposit, primary: true },
+      { t: "New Client Sign Up", s: "Create your BallOutBoys app account", href: k.newClientSignup },
       { t: "Existing Client Login", s: "Sign in to the app", href: k.clientSignIn },
       { t: "Book a 1-on-1 Lesson", s: "Pick a time and pay online", href: "/lessons" },
     ] },
