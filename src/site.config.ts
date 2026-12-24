@@ -29,7 +29,7 @@ export const site = {
 
   // Contact shown in the footer, Privacy Policy and Terms. Leave "" to hide.
   contactEmail: "info@balloutboysathletics.com",
-  contactPhone: "470-506-9046",
+  contactPhone: "",
 
   social: {
     instagram: "https://www.instagram.com/trainwithneddy/",
