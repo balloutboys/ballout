@@ -32,7 +32,7 @@ export default function Header() {
         </nav>
         <div className="header-cta">
           <a href={site.links.clientSignIn} target="_blank" rel="noopener" className="btn btn-ghost btn-sm hide-m">Client Login</a>
-          <Link href="/membership" className="btn btn-primary btn-sm">Join Now</Link>
+          <a href={site.links.foundersDeposit} target="_blank" rel="noopener" className="btn btn-primary btn-sm">Join Now</a>
           <button className="menu-btn" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}><Menu open={open} /></button>
         </div>
       </div>

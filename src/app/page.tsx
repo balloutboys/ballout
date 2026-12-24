@@ -32,7 +32,7 @@ export default function Home() {
             <p className="hero-sub">The Rotational Force Blueprint&trade;</p>
             <p className="lead">A guide to developing movement, rotational power, athleticism, and performance for the next level.</p>
             <div className="btn-row">
-              <Link href="/membership" className="btn btn-primary">Join the Membership <Arrow /></Link>
+              <a href={links.foundersDeposit} target="_blank" rel="noopener" className="btn btn-primary">Join the Membership <External /></a>
               <Link href="/lessons" className="btn btn-ghost">Book a 1-on-1 Lesson</Link>
             </div>
           </div>
@@ -126,8 +126,8 @@ export default function Home() {
 
       <CtaBand
         title={<>Ready to <span style={{ color: "#fff" }}>ball out?</span></>}
-        lead="New to BallOutBoys? Create your account in the app and pick your plan."
-        primary={{ href: links.newClientSignup, label: "New Client Sign Up", external: true }}
+        lead="Hold a Founders spot with a $50 refundable deposit. 300+ athletes trained · 30+ college commits."
+        primary={{ href: links.foundersDeposit, label: "Hold your Founders spot", external: true }}
         secondary={{ href: links.clientSignIn, label: "Existing Client Login", external: true }}
       />
     </>
