@@ -5,7 +5,6 @@ import Founders from "@/components/Founders";
 import VideoBackdrop from "@/components/VideoBackdrop";
 import Testimonials from "@/components/Testimonials";
 import { Checks, CtaBand, Faq } from "@/components/Blocks";
-import { Arrow } from "@/components/Icons";
 import { site } from "@/site.config";
 
 export const metadata: Metadata = {
@@ -29,9 +28,10 @@ export default function MembershipPage() {
             <VSL url={site.vsl.membership} title="Watch: In-Season Training" />
           </div>
           <div className="btn-row" style={{ justifyContent: "center", marginTop: 32 }}>
-            <a href="#plans" className="btn btn-primary">Choose your plan <Arrow /></a>
+            <a href={site.links.foundersDeposit} target="_blank" rel="noopener" className="btn btn-primary">Hold your Founders spot</a>
             <a href={site.links.advisingCall} target="_blank" rel="noopener" className="btn btn-ghost">Book your free athlete advising call</a>
           </div>
+          <p className="muted" style={{ textAlign: "center", marginTop: 16 }}>{site.stats[0].value} athletes trained · {site.stats[1].value} college commits</p>
         </div>
       </section>
 
@@ -81,7 +81,8 @@ export default function MembershipPage() {
             { q: "Who is the membership for?", a: "Baseball and softball athletes who are serious about getting better, from youth players to high school and college athletes chasing the next level." },
             { q: "Where is training?", a: `We train in ${site.location}. Exact session locations are shared in the app after you join.` },
             { q: "How do I book sessions?", a: "Once you join, everything is in the BallOutBoys app: your schedule, bookings and program." },
-            { q: "Which plan should I pick?", a: "The 12 Month Membership is the best value and the best results. The 6 Month plan covers a full season. Walk-On is the easiest way to get started." },
+            { q: "What are the Founders Membership terms?", a: "Founders pricing ends Jan 31, 2027, or when 30 spots fill. $299/month for months 1–6, then $350/month. Open to the first 30 sign-ups. 30-Day Guarantee: +5 mph exit velo in 30 days, or the next month is free. Hold a spot with a $50 refundable deposit that goes toward the first month. Ages 13 and up. Included: 4 sessions a week, groups of 8 or fewer, retesting every 4 weeks." },
+            { q: "Which plan should I pick?", a: "Founders Membership is open to the first 30 sign-ups. The 12 Month Membership is the best value for a full year. The 6 Month plan covers a full season. Walk-On is the easiest way to get started." },
             { q: "I'm already a member. How do I sign in?", a: "Use the Client Login button at the top of the page." },
           ]} />
         </div>
@@ -89,9 +90,9 @@ export default function MembershipPage() {
 
       <CtaBand
         title="Your spot is waiting."
-        lead="Join today and start training like a pro."
-        primary={{ href: "#plans", label: "Choose your plan" }}
-        secondary={{ href: site.links.newClientSignup, label: "New Client Sign Up", external: true }}
+        lead="Hold a Founders spot with a $50 refundable deposit. 300+ athletes trained · 30+ college commits."
+        primary={{ href: site.links.foundersDeposit, label: "Hold your Founders spot", external: true }}
+        secondary={{ href: "#plans", label: "See all plans" }}
       />
     </>
   );
