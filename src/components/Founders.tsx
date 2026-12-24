@@ -10,7 +10,6 @@ export default function Founders() {
   // Re-check in the visitor's browser so the section hides after the deadline without a rebuild.
   useEffect(() => { setExpired(Date.now() > new Date(f.deadline).getTime()); }, [f.deadline]);
   if (expired) return null;
-  const phoneHref = site.contactPhone ? `tel:${site.contactPhone.replace(/\D/g, "")}` : "";
   return (
     <section className="section" id="founders">
       <div className="wrap">
@@ -33,13 +32,7 @@ export default function Founders() {
             <dl className="f-rows">
               <div><dt>{site.stats[0].value}</dt><dd>Athletes coached</dd></div>
               <div><dt>{f.deadlineLabel}</dt><dd>Founder sign-up deadline</dd></div>
-              <div>
-                <dt>Call</dt>
-                <dd>
-                  Ask us about Founders pricing
-                  {phoneHref && <> · <a href={phoneHref} style={{ color: "#fff", textDecoration: "underline" }}>{site.contactPhone}</a></>}
-                </dd>
-              </div>
+              <div><dt>Ask</dt><dd>Ask us about Founders pricing</dd></div>
             </dl>
             <a href={site.links.foundersDeposit} target="_blank" rel="noopener" className="btn btn-white btn-block">Reserve your founder spot <External /></a>
             <p className="f-sub2" style={{ marginTop: 12, display: "flex", gap: 8, alignItems: "center" }}><Check size={18} /> Questions? DM @trainwithneddy or email {site.contactEmail}</p>
