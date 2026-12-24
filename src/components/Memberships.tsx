@@ -34,8 +34,7 @@ export default function Memberships() {
           ))}
         </ul>
       </div>
-      <a href={joinUrl(m.id)} target="_blank" rel="noopener" className="btn btn-primary btn-block">{m.name.startsWith("Founders") ? "Hold your Founders spot" : "See pricing & join"} <External /></a>
-      <p className="picker-note">{site.stats[0].value} athletes trained · {site.stats[1].value} college commits</p>
+      <a href={joinUrl(m.id)} target="_blank" rel="noopener" className="btn btn-primary btn-block">See pricing &amp; join <External /></a>
       <p className="picker-note">Opens the BallOutBoys app to see pricing and check out securely. Already a member? <a href={site.links.clientSignIn} target="_blank" rel="noopener">Sign in</a>.</p>
     </div>
   );
