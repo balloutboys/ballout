@@ -44,8 +44,8 @@ export default function MembershipPage() {
           </div>
           <div className="reveal">
             <Checks items={[
-              "Up to 4 one-hour small-group sessions a week",
-              "Strength, speed and hitting in groups of 5–8",
+              "4 one-hour small-group sessions a week",
+              "Strength, speed and hitting in groups of up to 8",
               "Retest every 4 weeks so you can watch your numbers move",
               "Baseball & softball · ages 13+ · in person or online",
               "Pro-level habits: nutrition, recovery and routine",
@@ -78,10 +78,10 @@ export default function MembershipPage() {
             <h2 className="h-md">Questions</h2>
           </div>
           <Faq items={[
-            { q: "Who is the membership for?", a: "Baseball and softball athletes who are serious about getting better, from youth players to high school and college athletes chasing the next level." },
+            { q: "Who is the membership for?", a: "Baseball and softball athletes ages 13 and up who are serious about getting better, from youth players to high school and college athletes chasing the next level. All group-training memberships are for ages 13+. Athletes under 13 start with a free assessment, then can continue with 1-on-1 lessons, which are open to any age, or the 5-lesson pack for ages 8–13." },
             { q: "Where is training?", a: `We train in ${site.location}. Exact session locations are shared in the app after you join.` },
             { q: "How do I book sessions?", a: "Once you join, everything is in the BallOutBoys app: your schedule, bookings and program." },
-            { q: "Which plan should I pick?", a: "The 12 Month Membership is the best value and the best results. The 6 Month plan covers a full season. Walk-On is the easiest way to get started." },
+            { q: "Which plan should I pick?", a: "The 12 Month Membership is the best regular value. The 6 Month plan covers a full season. Walk-On is month to month with no long-term commitment. New athletes ages 13+ can start with a free 3-day trial; Founders skip the trial and start on testing day." },
             { q: "I'm already a member. How do I sign in?", a: "Use the Client Login button at the top of the page." },
           ]} />
         </div>

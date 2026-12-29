@@ -38,7 +38,7 @@ export default function LessonsPage() {
               <span className="eyebrow">Book now</span>
               <h2 className="h-lg">Schedule your <span className="accent">session</span></h2>
             </div>
-            <Checks items={["Hitting, throwing, fielding or speed", "Fully personalized to the athlete", "Reschedule from your confirmation email"]} />
+            <Checks items={["Hitting, throwing, fielding or speed", "Fully personalized to the athlete, any age", "5-lesson pack for ages 8–13 only", "Reschedule from your confirmation email"]} />
           </div>
           <div className="cta-band" style={{ padding: "40px 24px" }}>
             <h3 className="h-md">Ready to book?</h3>
@@ -56,6 +56,7 @@ export default function LessonsPage() {
       <section className="section">
         <div className="wrap narrow">
           <Faq items={[
+            { q: "What ages can take lessons?", a: "1-on-1 lessons are open to athletes of any age. The 5-lesson pack is only for athletes ages 8–13. Athletes under 13 start with a free assessment, then can continue with 1-on-1 lessons or, if they are ages 8–13, the 5-lesson pack. Group-training memberships are for ages 13+." },
             { q: "How do I pay?", a: "You pay securely in the BallOutBoys app when you book." },
             { q: "Can I reschedule or cancel?", a: "Yes. Manage your sessions in the BallOutBoys app. See our Terms of Service for the cancellation policy." },
             { q: "Where are lessons held?", a: `In ${site.location}. The exact location is in your confirmation.` },

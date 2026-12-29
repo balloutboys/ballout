@@ -18,6 +18,7 @@ export default function BookPage() {
       <section className="section alt">
         <div className="wrap narrow">
           <Faq items={[
+            { q: "Which ages can join each program?", a: "All group-training memberships are for ages 13+. 1-on-1 lessons are open to any age. The 5-lesson pack is only for ages 8–13. Athletes under 13 start with a free assessment, then can continue with 1-on-1 lessons or, if they are ages 8–13, the 5-lesson pack." },
             { q: "How do I pay?", a: "Lessons and memberships are paid securely in the BallOutBoys app. Calls are free." },
             { q: "New to BallOutBoys?", a: "When you book a lesson or membership, you'll create your BallOutBoys app account as you check out." },
             { q: "Can I reschedule?", a: "Yes. Manage your bookings in the BallOutBoys app, or use the link in your call confirmation email." },

@@ -177,11 +177,11 @@ export const site = {
     guaranteeText: "exit velo in your first 30 days",
     perks: [
       "4 one-hour small-group sessions a week",
-      "Strength, speed & hitting in groups of 5–8",
+      "Strength, speed & hitting in groups of up to 8",
       "Retest every 4 weeks: watch your numbers move",
       "Baseball & softball · ages 13+ · in person or online",
     ],
-    fineprint: "Founder pricing is for the first 6 months; month-to-month is not eligible. *30-Day Exit Velo Guarantee: eligibility terms apply.",
+    fineprint: "Founder pricing is for the first 6 months; month-to-month is not eligible. After 6 months, membership becomes month to month unless you sign a new 6- or 12-month contract. Closes Jan 31, 2027 or when all 30 spots fill, whichever comes first. *30-Day Exit Velo Guarantee: eligibility terms apply.",
   },
 
   /**
@@ -279,8 +279,8 @@ export const memberships: Membership[] = [
   {
     id: "0899e30e-0731-4cb5-944d-c53e7929b95b",
     name: "Founders Member Program",
-    blurb: "Only 30 spots. Founder pricing plus the +5 MPH exit velo guarantee in your first 30 days.*",
-    body: "Be one of the first 30 athletes in. Founder pricing is for the first 6 months.",
+    blurb: "For current 1-on-1 and summer program athletes plus the first 30 new sign-ups. Founder pricing plus the +5 MPH exit velo guarantee in your first 30 days.*",
+    body: "Founder pricing is for the first 6 months, with a 6-month commitment. After 6 months, membership becomes month to month unless you sign a new 6- or 12-month contract. Founders skip the 3-day trial and start on testing day. Closes Jan 31, 2027 or when all 30 spots fill, whichever comes first.",
     features: [
       "Small-group training: strength, speed & hitting",
       "Retest every 4 weeks to track your numbers",
@@ -333,10 +333,10 @@ export const booking: BookingOption[] = [
     id: "membership",
     category: "Training",
     name: "Small-Group Membership",
-    duration: "Up to 4 sessions a week",
+    duration: "4 one-hour sessions a week",
     who: "Ages 13+ · in person or online",
     summary: "Year-round small-group training in strength, speed and hitting, with a retest every 4 weeks.",
-    includes: ["Groups of 5–8 athletes", "Retest every 4 weeks to track your numbers", "12 Month, 6 Month, Founders and Walk-On plans"],
+    includes: ["Groups of up to 8 athletes", "Retest every 4 weeks to track your numbers", "12 Month, 6 Month, Founders and Walk-On plans"],
     url: "https://beturrapp.com/join/balloutboys-athletics?package=0899e30e-0731-4cb5-944d-c53e7929b95b",
     cta: "Choose a membership",
   },
