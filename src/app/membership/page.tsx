@@ -44,7 +44,7 @@ export default function MembershipPage() {
           </div>
           <div className="reveal">
             <Checks items={[
-              "4 one-hour small-group sessions a week",
+              "3 one-hour small-group sessions a week (4 once the facility opens in Feb 2027)",
               "Strength, speed and hitting in groups of up to 8",
               "Retest every 4 weeks so you can watch your numbers move",
               "Baseball & softball · ages 13+ · in person or online",

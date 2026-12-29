@@ -176,7 +176,7 @@ export const site = {
     guarantee: "+5 MPH",
     guaranteeText: "exit velo in your first 30 days",
     perks: [
-      "4 one-hour small-group sessions a week",
+      "3 one-hour small-group sessions a week (4 once the facility opens in Feb 2027)",
       "Strength, speed & hitting in groups of up to 8",
       "Retest every 4 weeks: watch your numbers move",
       "Baseball & softball · ages 13+ · in person or online",
@@ -333,7 +333,7 @@ export const booking: BookingOption[] = [
     id: "membership",
     category: "Training",
     name: "Small-Group Membership",
-    duration: "4 one-hour sessions a week",
+    duration: "3 one-hour sessions a week (4 once the facility opens in Feb 2027)",
     who: "Ages 13+ · in person or online",
     summary: "Year-round small-group training in strength, speed and hitting, with a retest every 4 weeks.",
     includes: ["Groups of up to 8 athletes", "Retest every 4 weeks to track your numbers", "12 Month, 6 Month, Founders and Walk-On plans"],
