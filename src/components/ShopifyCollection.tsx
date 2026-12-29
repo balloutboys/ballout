@@ -38,8 +38,15 @@ const options = {
   },
   cart: {
     popup: false, // open Shopify checkout in this tab instead of a new one
+    contents: { discounts: false },
+    templates: {
+      footer: "{{^data.isEmpty}}<div class=\"{{data.classes.cart.footer}}\" data-element=\"cart.footer\"><p class=\"{{data.classes.cart.notice}}\" data-element=\"cart.notice\">{{data.text.notice}}</p><button class=\"{{data.classes.cart.button}}\" type=\"button\" data-element=\"cart.button\">{{data.text.button}}</button></div>{{/data.isEmpty}}",
+    },
     styles: { button: { "font-family": FONT, "font-weight": "700", "text-transform": "uppercase", "background-color": BLUE, ":hover": { "background-color": BLUE_HOVER }, "border-radius": "10px" } },
-    text: { total: "Subtotal", button: "Checkout" },
+    text: { button: "Checkout" },
+  },
+  lineItem: {
+    contents: { price: false, priceWithDiscounts: false },
   },
   toggle: { styles: { toggle: { "background-color": BLUE, ":hover": { "background-color": BLUE_HOVER } } } },
 };
