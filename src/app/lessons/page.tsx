@@ -42,7 +42,7 @@ export default function LessonsPage() {
           </div>
           <div className="cta-band" style={{ padding: "40px 24px" }}>
             <h3 className="h-md">Ready to book?</h3>
-            <p className="lead">See pricing, pick your times and pay securely in the BallOutBoys app.</p>
+            <p className="lead">Pick your times and pay securely in the BallOutBoys app.</p>
             <div className="btn-row" style={{ justifyContent: "center", marginTop: 22 }}>
               <a href={lesson.url} target="_blank" rel="noopener" className="btn btn-white">Book 1-on-1 lessons <External /></a>
               <Link href="/book" className="btn btn-ghost">See all booking options</Link>

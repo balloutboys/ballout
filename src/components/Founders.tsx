@@ -32,7 +32,7 @@ export default function Founders() {
             <dl className="f-rows">
               <div><dt>{site.stats[0].value}</dt><dd>Athletes coached</dd></div>
               <div><dt>{f.deadlineLabel}</dt><dd>Founder sign-up deadline</dd></div>
-              <div><dt>Ask</dt><dd>Ask us about Founders pricing</dd></div>
+              <div><dt>Ask</dt><dd>Ask us about Founders</dd></div>
             </dl>
             <a href={site.links.foundersDeposit} target="_blank" rel="noopener" className="btn btn-white btn-block">Reserve your founder spot <External /></a>
             <p className="f-sub2" style={{ marginTop: 12, display: "flex", gap: 8, alignItems: "center" }}><Check size={18} /> Questions? DM @trainwithneddy or email {site.contactEmail}</p>
