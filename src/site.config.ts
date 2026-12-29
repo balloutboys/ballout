@@ -182,7 +182,7 @@ export const site = {
       "Retest every 4 weeks: watch your numbers move",
       "Baseball & softball · ages 13+ · in person or online",
     ],
-    fineprint: "Founder pricing requires a 6- or 12-month commitment; month-to-month is not eligible. *30-Day Exit Velo Guarantee: eligibility terms apply.",
+    fineprint: "Founder pricing is $299/month for the first 6 months, then $350/month; month-to-month is not eligible. *30-Day Exit Velo Guarantee: eligibility terms apply.",
   },
 
   /**
@@ -281,7 +281,7 @@ export const memberships: Membership[] = [
     id: "0899e30e-0731-4cb5-944d-c53e7929b95b",
     name: "Founders Member Program",
     blurb: "Only 30 spots. Founder pricing plus the +5 MPH exit velo guarantee in your first 30 days.*",
-    body: "Be one of the first 30 athletes in. Lock in founder pricing on a 6- or 12-month commitment. Call for pricing.",
+    body: "Be one of the first 30 athletes in. Founder pricing is $299/month for the first 6 months, then $350/month. Call for pricing.",
     features: [
       "Small-group training: strength, speed & hitting",
       "Retest every 4 weeks to track your numbers",
