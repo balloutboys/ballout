@@ -15,6 +15,7 @@ const BLUE_HOVER = "#3b82f0";
 
 const options = {
   product: {
+    contents: { price: false, compareAt: false },
     styles: {
       product: {
         "@media (min-width: 601px)": { "max-width": "calc(25% - 20px)", "margin-left": "20px", "margin-bottom": "50px", width: "calc(25% - 20px)" },
@@ -22,15 +23,13 @@ const options = {
         imgWrapper: { "padding-top": "calc(100% + 15px)", position: "relative", height: "0" },
       },
       title: { "font-family": FONT, "font-weight": "800", "font-size": "20px", "text-transform": "uppercase", color: "#ffffff" },
-      price: { color: "#c9d1dc", "font-size": "16px" },
-      compareAt: { color: "#6b7685" },
       button: { "font-family": FONT, "font-weight": "700", "font-size": "16px", "letter-spacing": "0.06em", "text-transform": "uppercase", "background-color": BLUE, ":hover": { "background-color": BLUE_HOVER }, ":focus": { "background-color": BLUE_HOVER }, "border-radius": "10px", "padding-top": "14px", "padding-bottom": "14px" },
     },
     text: { button: "Add to cart" },
   },
   productSet: { styles: { products: { "@media (min-width: 601px)": { "margin-left": "-20px" } } } },
   modalProduct: {
-    contents: { img: false, imgWithCarousel: true, button: false, buttonWithQuantity: true },
+    contents: { img: false, imgWithCarousel: true, button: false, buttonWithQuantity: true, price: false, compareAt: false },
     styles: {
       product: { "@media (min-width: 601px)": { "max-width": "100%", "margin-left": "0px", "margin-bottom": "0px" } },
       button: { "background-color": BLUE, ":hover": { "background-color": BLUE_HOVER }, "border-radius": "10px" },

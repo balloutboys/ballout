@@ -7,7 +7,7 @@ import { site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: "Ebook: How To Move Like A Pro Before You're A Pro",
-  description: "How to move like a pro baseball player in high school and college: mentality, nutrition, the weight room, discipline, money, God and your friend circle. $29.99, instant access.",
+  description: "How to move like a pro baseball player in high school and college: mentality, nutrition, the weight room, discipline, money, God and your friend circle. Instant access.",
   openGraph: { images: ["/ebook/cover.jpg"] },
 };
 
@@ -26,9 +26,9 @@ const stack = [
 ];
 
 export default function EbookPage() {
-  const { ebookCheckout: buy, ebookPrice: price } = site.links;
+  const { ebookCheckout: buy } = site.links;
   const BuyBtn = ({ white }: { white?: boolean }) => (
-    <a href={buy} target="_blank" rel="noopener" className={`btn ${white ? "btn-white" : "btn-primary"}`}>Get instant access · {price} <External /></a>
+    <a href={buy} target="_blank" rel="noopener" className={`btn ${white ? "btn-white" : "btn-primary"}`}>Get instant access <External /></a>
   );
   const Trust = () => (
     <p className="trust">Secure checkout by Stripe · Card, Apple Pay &amp; Google Pay · Delivered to your inbox</p>
@@ -43,7 +43,7 @@ export default function EbookPage() {
             <span className="eyebrow">The official playbook · Out now</span>
             <h1 className="h-lg">How to move like a pro <span className="accent">before you&rsquo;re a pro</span></h1>
             <p className="lead">The habits, mindset and routines pro baseball players live by, written for high school and college athletes who want the next level.</p>
-            <div className="price-row"><span className="price">{price}</span><span className="muted">one-time · instant access</span></div>
+            <p className="muted">One-time · instant access</p>
             <div className="stack"><div className="btn-row"><BuyBtn /></div><Trust /></div>
           </div>
           <div style={{ display: "grid", placeItems: "center" }}>
@@ -84,14 +84,13 @@ export default function EbookPage() {
         <div className="wrap narrow">
           <div className="center stack reveal" style={{ marginBottom: 32 }}>
             <span className="eyebrow" style={{ justifyContent: "center" }}>Everything you get</span>
-            <h2 className="h-lg">One price. <span className="accent">Three wins.</span></h2>
+            <h2 className="h-lg">Three <span className="accent">wins.</span></h2>
           </div>
           <div className="offer reveal">
             {stack.map((x, i) => (
               <div key={x.t} className="offer-row"><span className="offer-n">0{i + 1}</span><div><strong>{x.t}</strong><p className="muted">{x.d}</p></div></div>
             ))}
             <div className="offer-total">
-              <div><p className="muted">Today</p><span className="price">{price}</span></div>
               <BuyBtn />
             </div>
             <Trust />
@@ -143,14 +142,14 @@ export default function EbookPage() {
         <div className="wrap">
           <div className="cta-band reveal">
             <h2 className="h-lg">The habits start now.</h2>
-            <p className="lead">The ebook, the free Skool community plus one month of the paid community free, and an athlete advising call for a 3-day free trial. {price}, one time.</p>
+            <p className="lead">The ebook, the free Skool community plus one month of the paid community free, and an athlete advising call for a 3-day free trial.</p>
             <div className="btn-row" style={{ justifyContent: "center", marginTop: 28 }}><BuyBtn white /></div>
             <p className="trust" style={{ color: "#cfe0f7", marginTop: 14 }}>Secure checkout by Stripe</p>
           </div>
         </div>
       </section>
 
-      <StickyBuy href={buy} label="Buy now" price={price} title="Move Like A Pro · Ebook" />
+      <StickyBuy href={buy} label="Buy now" title="Move Like A Pro · Ebook" />
     </>
   );
 }

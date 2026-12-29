@@ -4,8 +4,8 @@ import { joinUrl, memberships, site } from "@/site.config";
 import { Check, External } from "./Icons";
 
 /**
- * One membership picker: choose a plan from the dropdown, then "See pricing & join"
- * opens the BallOutBoys app sign-up page for that plan (prices live there, not on this site).
+ * One membership picker: choose a plan from the dropdown, then "Join"
+ * opens the BallOutBoys app sign-up page for that plan.
  */
 export default function Memberships() {
   const [id, setId] = useState(memberships.find((m) => m.featured)?.id ?? memberships[0].id);
@@ -34,8 +34,8 @@ export default function Memberships() {
           ))}
         </ul>
       </div>
-      <a href={joinUrl(m.id)} target="_blank" rel="noopener" className="btn btn-primary btn-block">See pricing &amp; join <External /></a>
-      <p className="picker-note">Opens the BallOutBoys app to see pricing and check out securely. Already a member? <a href={site.links.clientSignIn} target="_blank" rel="noopener">Sign in</a>.</p>
+      <a href={joinUrl(m.id)} target="_blank" rel="noopener" className="btn btn-primary btn-block">Join <External /></a>
+      <p className="picker-note">Opens the BallOutBoys app to check out securely. Already a member? <a href={site.links.clientSignIn} target="_blank" rel="noopener">Sign in</a>.</p>
     </div>
   );
 }
