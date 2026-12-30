@@ -86,6 +86,13 @@ export default function SummerPage() {
 
       <Testimonials title={<>Hear it from <span className="accent">them</span></>} />
 
+      <CtaBand
+        title="Don't waste your summer."
+        lead={`${s.spots}. Reserve your spot for Summer ${s.year}.`}
+        primary={{ href: "#reserve", label: "Reserve my spot" }}
+        secondary={{ href: "/membership", label: "See memberships" }}
+      />
+
       <section className="section">
         <div className="wrap narrow">
           <div className="stack reveal" style={{ marginBottom: 28 }}>
@@ -102,12 +109,6 @@ export default function SummerPage() {
         </div>
       </section>
 
-      <CtaBand
-        title="Don't waste your summer."
-        lead={`${s.spots}. Reserve your spot for Summer ${s.year}.`}
-        primary={{ href: "#reserve", label: "Reserve my spot" }}
-        secondary={{ href: "/membership", label: "See memberships" }}
-      />
     </>
   );
 }
