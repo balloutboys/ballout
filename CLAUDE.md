@@ -25,3 +25,4 @@
 - The booking button stays "Book your free call" (the strategy call is free).
 - Description: "Book a free strategy call to cover your goals and how our development system works."
 - Always include: "This call is for fit—acceptance isn't guaranteed."
+- Customer-facing app name: say "Beturr app" (never "BallOutBoys app").

@@ -34,7 +34,7 @@ export default function MembershipPage() {
           <div className="stack reveal">
             <span className="eyebrow">What you get</span>
             <h2 className="h-lg">Everything in <span className="accent">one place</span></h2>
-            <p className="lead">Your membership runs through the BallOutBoys app. Book sessions, follow your program and track your progress.</p>
+            <p className="lead">Your membership runs through the Beturr app. Book sessions, follow your program and track your progress.</p>
           </div>
           <div className="reveal">
             <Checks items={[
@@ -69,7 +69,7 @@ export default function MembershipPage() {
           <Faq items={[
             { q: "Who is the membership for?", a: "Baseball and softball athletes ages 13 and up who are serious about getting better, from youth players to high school and college athletes chasing the next level. All group-training memberships are for ages 13+. Athletes under 13 start with a free assessment, then can continue with 1-on-1 lessons, which are open to any age, or the 5-lesson pack for ages 8–13." },
             { q: "Where is training?", a: `We train in ${site.location}. Exact session locations are shared in the app after you join.` },
-            { q: "How do I book sessions?", a: "Once you join, everything is in the BallOutBoys app: your schedule, bookings and program." },
+            { q: "How do I book sessions?", a: "Once you join, everything is in the Beturr app: your schedule, bookings and program." },
             { q: "Which plan should I pick?", a: "The Year Round Membership is the best regular value. The In Season plan covers a full season. Walk-On is month to month with no long-term commitment. New athletes ages 13+ can start with a free 3-day trial; Founders skip the trial and start on testing day." },
             { q: "I'm already a member. How do I sign in?", a: "Use the Client Login button at the top of the page." },
           ]} />

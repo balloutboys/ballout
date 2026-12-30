@@ -5,7 +5,7 @@ import { Check, External } from "./Icons";
 
 /**
  * One membership picker: choose a plan from the dropdown, then "Join"
- * opens the BallOutBoys app sign-up page for that plan.
+ * opens the Beturr app sign-up page for that plan.
  */
 export default function Memberships() {
   const [id, setId] = useState(memberships.find((m) => m.featured)?.id ?? memberships[0].id);
