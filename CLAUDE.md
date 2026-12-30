@@ -28,3 +28,4 @@
 - Customer-facing app name: say "Beturr app" (never "BallOutBoys app").
 - Summer Program Calendly event is intentionally OFF until April. Keep `summer.bookingOpen: false` in `src/site.config.ts` until then; set it to true when the event is turned back on.
 - The athlete advising call (strategy-call) is for Membership only.
+- Deploys: every merge to `main` deploys to two Vercel projects ("ballout" and "balloutboys"), so each merge uses 2 deploys of the daily limit. Batch small edits into one PR when possible.

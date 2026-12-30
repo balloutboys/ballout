@@ -5,6 +5,7 @@ import { visibleBooking, site } from "@/site.config";
 import { Check, External, Arrow } from "./Icons";
 
 const ALL_CATS = ["All", "Training", "Calls", "Programs"] as const;
+// Summer booking stays hidden while its Calendly event is off (site.summer.bookingOpen).
 const CATS = ALL_CATS.filter((c) => c === "All" || visibleBooking.some((b) => b.category === c));
 
 /** Booking hub: pick a category, pick a session, see details, then book through Beturr / Calendly. */
