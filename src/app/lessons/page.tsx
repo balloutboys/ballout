@@ -57,7 +57,7 @@ export default function LessonsPage() {
             { q: "How do I pay?", a: "You pay securely in the BallOutBoys app when you book." },
             { q: "Can I reschedule or cancel?", a: "Yes. Manage your sessions in the BallOutBoys app. See our Terms of Service for the cancellation policy." },
             { q: "Where are lessons held?", a: `In ${site.location}. The exact location is in your confirmation.` },
-            { q: "Are lessons included in membership?", a: "Memberships are booked in the BallOutBoys app. 1-on-1 lessons can be booked here by anyone." },
+            { q: "Are lessons included in membership?", a: "Individual lessons are not included in membership. All private lessons are booked and paid for separately based on each athlete\u2019s individual development needs." },
           ]} />
         </div>
       </section>
