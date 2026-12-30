@@ -13,7 +13,7 @@ export default function LessonsPage() {
   const lesson = booking.find((b) => b.id === "1on1")!;
   return (
     <>
-      <PageHead eyebrow="Private training" title={<>1-on-1 <span className="accent">Lessons</span></>} lead="Your swing, your arm, your game. Pick a time, pay securely, and show up ready to work.">
+      <PageHead eyebrow="Private training" title={<>1-on-1 <span className="accent">Lessons</span></>} lead="Personalized instruction built around your swing, your arm, and your individual development goals. Choose a time, book your session, and come ready to work.">
         <div className="btn-row" style={{ marginTop: 26 }}>
           <a href="#book" className="btn btn-primary">Book a lesson</a>
         </div>
