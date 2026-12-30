@@ -47,7 +47,6 @@ export default function MembershipPage() {
               "Baseball & softball · ages 13+ · in person or online",
               "Pro-level habits: nutrition, recovery and routine",
               "Book and manage everything in the app",
-              `Coaching from ${site.coach}, who has played the game at the pro level`,
             ]} />
           </div>
         </div>
