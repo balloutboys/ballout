@@ -41,10 +41,22 @@ export default function SummerPage() {
               ))}
             </ol>
           </div>
-          <div className="btn-row" style={{ justifyContent: "center", marginTop: 32 }}>
-            <a href="#reserve" className="btn btn-primary">Reserve my spot</a>
-            <a href="#details" className="btn btn-ghost">See details</a>
+        </div>
+      </section>
+
+      <section className="section" id="reserve">
+        <div className="wrap">
+          <div className="center stack reveal" style={{ marginBottom: 32 }}>
+            <span className="eyebrow">Reserve your spot</span>
+            <h2 className="h-lg">Lock in <span className="accent">summer {s.year}</span></h2>
+            <p className="lead">Pick a time below to reserve your athlete&rsquo;s spot and get the full schedule.</p>
           </div>
+          <div className="embed-frame">
+            <iframe src={`${site.links.summerSignup}?hide_gdpr_banner=1&primary_color=1763c9`} title="Reserve a summer program spot" loading="lazy" style={{ minHeight: 760 }} />
+          </div>
+          <p className="muted center" style={{ marginTop: 16, fontSize: 14 }}>
+            Calendar not loading? <a className="accent" href={site.links.summerSignup} target="_blank" rel="noopener">Reserve on Calendly</a>.
+          </p>
         </div>
       </section>
 
@@ -73,22 +85,6 @@ export default function SummerPage() {
       </section>
 
       <Testimonials title={<>Hear it from <span className="accent">them</span></>} />
-
-      <section className="section" id="reserve">
-        <div className="wrap">
-          <div className="center stack reveal" style={{ marginBottom: 32 }}>
-            <span className="eyebrow">Reserve your spot</span>
-            <h2 className="h-lg">Lock in <span className="accent">summer {s.year}</span></h2>
-            <p className="lead">Pick a time below to reserve your athlete&rsquo;s spot and get the full schedule.</p>
-          </div>
-          <div className="embed-frame">
-            <iframe src={`${site.links.summerSignup}?hide_gdpr_banner=1&primary_color=1763c9`} title="Reserve a summer program spot" loading="lazy" style={{ minHeight: 760 }} />
-          </div>
-          <p className="muted center" style={{ marginTop: 16, fontSize: 14 }}>
-            Calendar not loading? <a className="accent" href={site.links.summerSignup} target="_blank" rel="noopener">Reserve on Calendly</a>.
-          </p>
-        </div>
-      </section>
 
       <section className="section">
         <div className="wrap narrow">
