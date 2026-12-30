@@ -67,8 +67,6 @@ export default function MembershipPage() {
         </div>
       </section>
 
-      <Testimonials title={<>Real athletes. <span className="accent">Real results.</span></>} />
-
       <Founders />
 
       <section className="section alt" id="plans">
@@ -81,6 +79,8 @@ export default function MembershipPage() {
           <Memberships />
         </div>
       </section>
+
+      <Testimonials title={<>Real athletes. <span className="accent">Real results.</span></>} />
 
       <section className="section">
         <div className="wrap narrow">
