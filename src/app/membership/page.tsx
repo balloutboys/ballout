@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import VSL from "@/components/VSL";
-import Founders from "@/components/Founders";
 import VideoBackdrop from "@/components/VideoBackdrop";
 import Testimonials from "@/components/Testimonials";
 import { Checks, CtaBand, Faq } from "@/components/Blocks";
@@ -58,8 +57,6 @@ export default function MembershipPage() {
           </div>
         </div>
       </section>
-
-      <Founders />
 
       <Testimonials title={<>Real athletes. <span className="accent">Real results.</span></>} />
 
