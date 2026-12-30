@@ -5,7 +5,7 @@ import { site } from "@/site.config";
 
 export const metadata: Metadata = {
   title: "Book",
-  description: "Book 1-on-1 lessons, memberships, a free athlete advising call or the summer program with BallOutBoys Athletics.",
+  description: "Book 1-on-1 lessons, memberships, or a free athlete advising call with BallOutBoys Athletics.",
 };
 
 export default function BookPage() {
