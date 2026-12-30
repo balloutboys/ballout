@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { joinUrl, memberships, site } from "@/site.config";
+import { memberships, site } from "@/site.config";
 import { Check, External } from "./Icons";
 
 /**
@@ -34,8 +34,8 @@ export default function Memberships() {
           ))}
         </ul>
       </div>
-      <a href={joinUrl(m.id)} target="_blank" rel="noopener" className="btn btn-primary btn-block">Join <External /></a>
-      <p className="picker-note">Opens the BallOutBoys app to check out securely. Already a member? <a href={site.links.clientSignIn} target="_blank" rel="noopener">Sign in</a>.</p>
+      <a href={site.links.advisingCall} target="_blank" rel="noopener" className="btn btn-primary btn-block">Book your free athlete advising call <External /></a>
+      <p className="picker-note">Talk with Coach Ned about your goals and which plan fits. Already a member? <a href={site.links.clientSignIn} target="_blank" rel="noopener">Sign in</a>.</p>
     </div>
   );
 }

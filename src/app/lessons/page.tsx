@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Checks, Faq, PageHead } from "@/components/Blocks";
 import { External } from "@/components/Icons";
-import Link from "next/link";
 import { booking, site } from "@/site.config";
 import Reviews from "@/components/Reviews";
 
@@ -17,7 +16,6 @@ export default function LessonsPage() {
       <PageHead eyebrow="Private training" title={<>1-on-1 <span className="accent">Lessons</span></>} lead="Your swing, your arm, your game. Pick a time, pay securely, and show up ready to work.">
         <div className="btn-row" style={{ marginTop: 26 }}>
           <a href="#book" className="btn btn-primary">Book a lesson</a>
-          <Link href="/book" className="btn btn-ghost">All booking options</Link>
         </div>
       </PageHead>
 
@@ -45,7 +43,6 @@ export default function LessonsPage() {
             <p className="lead">Pick your times and pay securely in the BallOutBoys app.</p>
             <div className="btn-row" style={{ justifyContent: "center", marginTop: 22 }}>
               <a href={lesson.url} target="_blank" rel="noopener" className="btn btn-white">Book 1-on-1 lessons <External /></a>
-              <Link href="/book" className="btn btn-ghost">See all booking options</Link>
             </div>
           </div>
         </div>

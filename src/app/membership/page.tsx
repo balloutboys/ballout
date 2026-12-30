@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import VSL from "@/components/VSL";
-import Memberships from "@/components/Memberships";
 import Founders from "@/components/Founders";
+import Memberships from "@/components/Memberships";
 import VideoBackdrop from "@/components/VideoBackdrop";
 import Testimonials from "@/components/Testimonials";
 import { Checks, CtaBand, Faq } from "@/components/Blocks";
@@ -23,14 +23,13 @@ export default function MembershipPage() {
           <div className="center stack" style={{ maxWidth: 900, margin: "0 auto" }}>
             <span className="eyebrow">BallOutBoys Membership</span>
             <h1 className="h-lg">Train like the next level <span className="accent">is already yours.</span></h1>
-            <p className="lead">Watch the video, then pick your plan. This is how BallOutBoys athletes build strength, movement and the habits that get them seen.</p>
+            <p className="lead">Watch the video, then book your free athlete advising call. This is how BallOutBoys athletes build strength, movement and the habits that get them seen.</p>
           </div>
           <div style={{ maxWidth: 960, margin: "40px auto 0" }}>
             <VSL url={site.vsl.membership} title="Watch: In-Season Training" />
           </div>
           <div className="btn-row" style={{ justifyContent: "center", marginTop: 32 }}>
-            <a href={site.links.foundersDeposit} target="_blank" rel="noopener" className="btn btn-primary">Choose your plan <Arrow /></a>
-            <a href={site.links.advisingCall} target="_blank" rel="noopener" className="btn btn-ghost">Book your free athlete advising call</a>
+            <a href={site.links.advisingCall} target="_blank" rel="noopener" className="btn btn-primary">Book your free athlete advising call <Arrow /></a>
           </div>
         </div>
       </section>
@@ -65,7 +64,7 @@ export default function MembershipPage() {
           <div className="center stack reveal" style={{ marginBottom: 40 }}>
             <span className="eyebrow">Plans</span>
             <h2 className="h-lg">Pick your <span className="accent">membership</span></h2>
-            <p className="lead">Pick a plan, then check out securely in the BallOutBoys app.</p>
+            <p className="lead">Pick a plan, then book your free athlete advising call to get started.</p>
           </div>
           <Memberships />
         </div>
@@ -81,7 +80,7 @@ export default function MembershipPage() {
             { q: "Who is the membership for?", a: "Baseball and softball athletes ages 13 and up who are serious about getting better, from youth players to high school and college athletes chasing the next level. All group-training memberships are for ages 13+. Athletes under 13 start with a free assessment, then can continue with 1-on-1 lessons, which are open to any age, or the 5-lesson pack for ages 8–13." },
             { q: "Where is training?", a: `We train in ${site.location}. Exact session locations are shared in the app after you join.` },
             { q: "How do I book sessions?", a: "Once you join, everything is in the BallOutBoys app: your schedule, bookings and program." },
-            { q: "Which plan should I pick?", a: "The 12 Month Membership is the best regular value. The 6 Month plan covers a full season. Walk-On is month to month with no long-term commitment. New athletes ages 13+ can start with a free 3-day trial; Founders skip the trial and start on testing day." },
+            { q: "Which plan should I pick?", a: "The Year Round Membership is the best regular value. The In Season plan covers a full season. Walk-On is month to month with no long-term commitment. New athletes ages 13+ can start with a free 3-day trial; Founders skip the trial and start on testing day." },
             { q: "I'm already a member. How do I sign in?", a: "Use the Client Login button at the top of the page." },
           ]} />
         </div>
@@ -90,7 +89,7 @@ export default function MembershipPage() {
       <CtaBand
         title="Your spot is waiting."
         lead="Join today and start training like a pro."
-        primary={{ href: site.links.foundersDeposit, label: "Choose your plan", external: true }}
+        primary={{ href: site.links.advisingCall, label: "Book your free athlete advising call", external: true }}
         secondary={{ href: site.links.newClientSignup, label: "New Client Sign Up", external: true }}
       />
     </>
