@@ -23,6 +23,7 @@ export default function Home() {
             <p className="lead">A guide to developing movement, rotational power, athleticism, and performance for the next level.</p>
             <div className="btn-row">
               <a href={links.advisingCall} target="_blank" rel="noopener" className="btn btn-primary">Book your free athlete advising call <Arrow /></a>
+              <a href={links.skool} target="_blank" rel="noopener" className="btn btn-ghost">Join our free Skool community</a>
             </div>
           </div>
         </div>
