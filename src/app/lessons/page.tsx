@@ -20,12 +20,11 @@ export default function LessonsPage() {
       </PageHead>
 
       <section className="section tight">
-        <div className="wrap grid g3">
-          {[
-            { n: "01", t: "Pick a time", d: "Choose a lesson type and an open time that works for you." },
-            { n: "02", t: "Pay online", d: "Secure checkout in the BallOutBoys app." },
-            { n: "03", t: "Train", d: "Get a confirmation and reminders, then show up and put in the work." },
-          ].map((x) => (<div key={x.n} className="card reveal"><div className="num">{x.n}</div><h3>{x.t}</h3><p>{x.d}</p></div>))}
+        <div className="wrap narrow stack-lg reveal">
+          <span className="eyebrow">Our approach</span>
+          <h2 className="h-md">Skills, mindset <span className="accent">and confidence.</span></h2>
+          <p className="lead" style={{ maxWidth: "none" }}>At Ball Out Boys, we&rsquo;re passionate about helping athletes sharpen their skills, strengthen their mindset, and build confidence on and off the field. Our goal is to guide players to trust in their abilities, embrace new techniques, and develop both mentally and physically so they can compete at the highest levels of baseball.</p>
+          <p className="lead" style={{ maxWidth: "none" }}>We believe in pairing athletes&rsquo; commitment and dedication with trainers who serve not just as coaches, but also as mentors and role models. Together, we help players elevate their skills, decision-making, and overall potential as athletes.</p>
         </div>
       </section>
 
