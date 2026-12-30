@@ -262,7 +262,7 @@ export const memberships: Membership[] = [
     features: [
       "Small-group training: strength, speed & hitting",
       "Retest every 4 weeks to track your numbers",
-      "Everything managed in the BallOutBoys app",
+      "Everything managed in the Beturr app",
     ],
     featured: true,
   },
@@ -274,7 +274,7 @@ export const memberships: Membership[] = [
     features: [
       "Small-group training: strength, speed & hitting",
       "Retest every 4 weeks to track your numbers",
-      "Everything managed in the BallOutBoys app",
+      "Everything managed in the Beturr app",
     ],
   },
   {
@@ -285,7 +285,7 @@ export const memberships: Membership[] = [
     features: [
       "Small-group training: strength, speed & hitting",
       "Retest every 4 weeks to track your numbers",
-      "Everything managed in the BallOutBoys app",
+      "Everything managed in the Beturr app",
     ],
   },
   {
@@ -296,7 +296,7 @@ export const memberships: Membership[] = [
     features: [
       "Small-group training: strength, speed & hitting",
       "Retest every 4 weeks to track your numbers",
-      "Everything managed in the BallOutBoys app",
+      "Everything managed in the Beturr app",
     ],
   },
 ];
@@ -326,7 +326,7 @@ export const booking: BookingOption[] = [
     duration: "Private session",
     who: "Baseball & softball · all ages",
     summary: "Private training with Coach Ned focused on your swing, your arm and your game.",
-    includes: ["Hitting, throwing, fielding or speed: you pick the focus", "Drills to take home so the work sticks", "Book, pay and manage sessions in the BallOutBoys app"],
+    includes: ["Hitting, throwing, fielding or speed: you pick the focus", "Drills to take home so the work sticks", "Book, pay and manage sessions in the Beturr app"],
     url: "https://beturrapp.com/join/balloutboys-athletics?package=24535870-23f8-4652-be61-e9a4c4cf59ff",
     cta: "Book",
   },

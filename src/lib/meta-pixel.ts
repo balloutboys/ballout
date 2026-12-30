@@ -74,7 +74,7 @@ export function metaEventForHref(href: string, base = "https://www.balloutboysat
   // Ebook Stripe Payment Link
   if (host === "buy.stripe.com") return "InitiateCheckout";
 
-  // BallOutBoys app join / package checkout
+  // Beturr app join / package checkout
   if (host === "beturrapp.com" && path.startsWith("/join")) return "CompleteRegistration";
 
   // Book-a-call: GHL booking widget/links, plus the Calendly call links currently on the site

@@ -51,7 +51,7 @@ export default function BookingApp() {
           )}
           <p className="bk-note">
             {sel.url.includes("beturrapp.com")
-              ? <>Opens the BallOutBoys app to pick your times and pay securely. Already a client? <a href={site.links.clientSignIn} target="_blank" rel="noopener">Sign in</a>.</>
+              ? <>Opens the Beturr app to pick your times and pay securely. Already a client? <a href={site.links.clientSignIn} target="_blank" rel="noopener">Sign in</a>.</>
               : sel.url.includes("calendly.com") ? "Opens the calendar to pick a time. No payment needed." : "Takes you to the plans on this site."}
           </p>
         </div>

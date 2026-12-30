@@ -16,7 +16,7 @@ export default function LinksPage() {
   const groups: { name: string; items: L[] }[] = [
     { name: "Get started", items: [
       { t: "Memberships", s: "Ages 13+ · Founders membership", href: k.foundersDeposit, primary: true },
-      { t: "New Client Sign Up", s: "Create your BallOutBoys app account", href: k.newClientSignup },
+      { t: "New Client Sign Up", s: "Create your Beturr app account", href: k.newClientSignup },
       { t: "Existing Client Login", s: "Sign in to the app", href: k.clientSignIn },
       { t: "Book a 1-on-1 Lesson", s: "All ages · Pick a time and pay online", href: "/lessons" },
     ] },
