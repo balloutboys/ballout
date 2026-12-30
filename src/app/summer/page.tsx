@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function SummerPage() {
   const s = site.summer;
-  const open = s.registrationOpen;
+  const open = s.bookingOpen;
   const details = [
     { k: "Dates", v: s.dates },
     { k: "Who", v: s.ages },

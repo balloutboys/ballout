@@ -55,7 +55,7 @@ export const site = {
     merchStore: "https://balloutboysmerch.com",
     // Your Google Business reviews link (shows a "Read on Google" button). Leave "" to hide.
     googleReviews: "https://share.google/WstQeSODwrDuPo35r",
-    // Where the summer program "Reserve a spot" buttons go. Hidden while site.summer.registrationOpen is false.
+    // Where the summer program "Reserve a spot" buttons go. Hidden while site.summer.bookingOpen is false.
     summerSignup: "https://calendly.com/balloutboysathletics/summer-pogram",
   },
 
@@ -236,8 +236,9 @@ export const site = {
     location: "Metro Atlanta",
     price: "Book your free call",
     spots: "Limited spots",
-    /** Set true to show summer booking again on /summer and /book. */
-    registrationOpen: false,
+    // The Summer Program event in Calendly is off. Flip to true when it is
+    // turned back on and the booking calendar shows again on /summer and /book.
+    bookingOpen: false,
   },
 };
 
@@ -369,9 +370,9 @@ export const booking: BookingOption[] = [
   },
 ];
 
-/** Booking options currently shown on /book. Summer is hidden while registration is closed. */
+/** Booking options currently shown on /book. Summer is hidden while booking is closed. */
 export const visibleBooking: BookingOption[] = booking.filter(
-  (b) => b.id !== "summer" || site.summer.registrationOpen,
+  (b) => b.id !== "summer" || site.summer.bookingOpen,
 );
 
 export const nav = [
