@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const values = [
   { t: "Faith first", d: "Keep God first and hold unshakeable faith. Everything else is built on that." },
-  { t: "See it first", d: "Visualize it before you live it. Train like the next level is already yours." },
+  { t: "Mindset matters", d: "Visualize it before you live it. Train like the next level is already yours." },
   { t: "Pro habits", d: "The work behind closed doors: nutrition, recovery, discipline and the weight room." },
   { t: "Lift others", d: "Use the game you love to chase your dream and help others get there too." },
 ];
