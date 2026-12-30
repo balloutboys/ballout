@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 export default function MembershipPage() {
   return (
     <>
-      <section className="page-head has-video" style={{ paddingBottom: 80 }}>
+      <section className="page-head has-video" style={{ paddingBottom: 0, borderBottom: "none" }}>
         <VideoBackdrop start={3} />
         <div className="wrap">
           <div className="center stack" style={{ maxWidth: 900, margin: "0 auto" }}>
@@ -32,7 +32,7 @@ export default function MembershipPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section" style={{ paddingTop: 48 }}>
         <div className="wrap split">
           <div className="stack reveal">
             <span className="eyebrow">What you get</span>
