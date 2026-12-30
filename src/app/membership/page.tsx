@@ -26,6 +26,9 @@ export default function MembershipPage() {
           <div style={{ maxWidth: 960, margin: "40px auto 0" }}>
             <VSL url={site.vsl.membership} title="Watch: In-Season Training" />
           </div>
+          <div className="btn-row" style={{ justifyContent: "center", marginTop: 32 }}>
+            <a href={site.links.advisingCall} target="_blank" rel="noopener" className="btn btn-primary">Book your free athlete advising call <Arrow /></a>
+          </div>
         </div>
       </section>
 
@@ -46,14 +49,6 @@ export default function MembershipPage() {
               "Book and manage everything in the app",
               `Coaching from ${site.coach}, who has played the game at the pro level`,
             ]} />
-          </div>
-        </div>
-      </section>
-
-      <section className="section tight" style={{ paddingTop: 0 }}>
-        <div className="wrap">
-          <div className="btn-row" style={{ justifyContent: "center", marginTop: 0 }}>
-            <a href={site.links.advisingCall} target="_blank" rel="noopener" className="btn btn-primary">Book your free athlete advising call <Arrow /></a>
           </div>
         </div>
       </section>
