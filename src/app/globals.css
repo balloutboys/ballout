@@ -535,3 +535,21 @@ iframe[hidden] { display: none !important; }
 .pillars .card h3 { font-size: 22px; }
 @media (max-width: 1100px) { .pillars { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 760px) { .pillars { grid-template-columns: 1fr; } }
+
+/* Membership: how it works */
+.how { max-width: 960px; margin: 40px auto 0; }
+.how-steps { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: left; }
+.how-steps .card { padding: 22px; display: flex; gap: 16px; align-items: flex-start; }
+.how-steps .num { font-size: 40px; }
+.how-steps h3 { font-size: 22px; margin: 0; }
+.how-steps p { margin-top: 6px; font-size: 15px; }
+@media (max-width: 760px) { .how-steps { grid-template-columns: 1fr; gap: 10px; } .how-steps .card { padding: 16px 18px; } }
+/* Membership picker: keep everything inside the card on phones */
+.picker { grid-template-columns: minmax(0, 1fr); }
+.picker > * { min-width: 0; }
+.picker .btn { white-space: normal; text-align: center; line-height: 1.2; padding-block: 12px; }
+@media (max-width: 520px) {
+  .picker-head h3 { font-size: 26px; }
+  .picker .checks li { font-size: 15px; }
+  .picker .btn { font-size: 16px; }
+}
