@@ -16,6 +16,7 @@ export const site = {
     "/media/athletes/pride-ready.jpg",
     "/media/athletes/ready-third-base.jpg",
     "/media/athletes/dugout.jpg",
+    "/media/athletes/power-swing-logo.jpg",
   ],
   shortName: "BallOutBoys",
   tagline: "Baseball & softball player development",
