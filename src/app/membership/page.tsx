@@ -26,13 +26,13 @@ export default function MembershipPage() {
           <div style={{ maxWidth: 960, margin: "40px auto 0" }}>
             <VSL url={site.vsl.membership} title="Watch: In-Season Training" />
           </div>
-          <div className="btn-row" style={{ justifyContent: "center", marginTop: 32 }}>
+          <div className="btn-row" style={{ justifyContent: "center", marginTop: 40 }}>
             <a href={site.links.advisingCall} target="_blank" rel="noopener" className="btn btn-primary">Book your free athlete advising call <Arrow /></a>
           </div>
         </div>
       </section>
 
-      <section className="section" style={{ paddingTop: 48 }}>
+      <section className="section mem-get">
         <div className="wrap split">
           <div className="stack reveal">
             <span className="eyebrow">What you get</span>

@@ -553,3 +553,7 @@ iframe[hidden] { display: none !important; }
   .picker .checks li { font-size: 15px; }
   .picker .btn { font-size: 16px; }
 }
+
+/* Membership: even 40px gaps VSL -> button -> What you get */
+.section.mem-get { padding-top: 18px; }
+@media (max-width: 760px) { .section.mem-get { padding-top: 34px; } }
