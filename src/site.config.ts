@@ -236,6 +236,10 @@ export const site = {
     location: "Metro Atlanta",
     price: "Book your free call",
     spots: "Limited spots",
+    // The Summer Program event in Calendly is off until April. Flip to true
+    // when it is turned back on and the booking calendar shows again.
+    bookingOpen: false,
+    opensLabel: "April",
   },
 };
 

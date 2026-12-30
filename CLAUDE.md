@@ -26,3 +26,5 @@
 - Description: "Book a free strategy call to cover your goals and how our development system works."
 - Always include: "This call is for fit—acceptance isn't guaranteed."
 - Customer-facing app name: say "Beturr app" (never "BallOutBoys app").
+- Summer Program Calendly event is intentionally OFF until April. Keep `summer.bookingOpen: false` in `src/site.config.ts` until then; set it to true when the event is turned back on.
+- The athlete advising call (strategy-call) is for Membership only.

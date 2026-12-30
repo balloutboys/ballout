@@ -49,14 +49,26 @@ export default function SummerPage() {
           <div className="center stack reveal" style={{ marginBottom: 32 }}>
             <span className="eyebrow">Reserve your spot</span>
             <h2 className="h-lg">Lock in <span className="accent">summer {s.year}</span></h2>
-            <p className="lead">Pick a time below to reserve your athlete&rsquo;s spot and get the full schedule.</p>
+            <p className="lead">{s.bookingOpen ? <>Pick a time below to reserve your athlete&rsquo;s spot and get the full schedule.</> : <>Booking for summer {s.year} opens in {s.opensLabel}. Spots are limited, so check back then.</>}</p>
           </div>
-          <div className="embed-frame">
-            <iframe src={`${site.links.summerSignup}?hide_gdpr_banner=1&primary_color=1763c9`} title="Reserve a summer program spot" loading="lazy" style={{ minHeight: 760 }} />
-          </div>
-          <p className="muted center" style={{ marginTop: 16, fontSize: 14 }}>
-            Calendar not loading? <a className="accent" href={site.links.summerSignup} target="_blank" rel="noopener">Reserve on Calendly</a>.
-          </p>
+          {s.bookingOpen ? (
+            <>
+              <div className="embed-frame">
+                <iframe src={`${site.links.summerSignup}?hide_gdpr_banner=1&primary_color=1763c9`} title="Reserve a summer program spot" loading="lazy" style={{ minHeight: 760 }} />
+              </div>
+              <p className="muted center" style={{ marginTop: 16, fontSize: 14 }}>
+                Calendar not loading? <a className="accent" href={site.links.summerSignup} target="_blank" rel="noopener">Reserve on Calendly</a>.
+              </p>
+            </>
+          ) : (
+            <div className="card center stack reveal" style={{ maxWidth: 640, margin: "0 auto", padding: 32 }}>
+              <h3 className="h-md">Booking opens in {s.opensLabel}</h3>
+              <p className="muted">The free strategy call calendar for summer {s.year} goes live in {s.opensLabel}. Follow us so you know the moment it opens.</p>
+              <div className="btn-row" style={{ justifyContent: "center" }}>
+                <a href={site.social.instagram} target="_blank" rel="noopener" className="btn btn-primary">Follow on Instagram</a>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
