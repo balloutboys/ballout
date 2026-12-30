@@ -28,6 +28,18 @@ export default function MembershipPage() {
           <div style={{ maxWidth: 960, margin: "40px auto 0" }}>
             <VSL url={site.vsl.membership} title="Watch: In-Season Training" />
           </div>
+          <div className="how reveal">
+            <p className="eyebrow" style={{ justifyContent: "center" }}>How it works</p>
+            <ol className="how-steps">
+              {[
+                { t: "Book your free call", d: "Pick a time for a free athlete advising call with Coach Ned." },
+                { t: "Get your plan", d: "We go over your goals and match you to the membership that fits." },
+                { t: "Start training", d: "Small-group sessions, retesting every 4 weeks, everything in the app." },
+              ].map((x, i) => (
+                <li key={x.t} className="card"><span className="num">0{i + 1}</span><div><h3>{x.t}</h3><p>{x.d}</p></div></li>
+              ))}
+            </ol>
+          </div>
           <div className="btn-row" style={{ justifyContent: "center", marginTop: 32 }}>
             <a href={site.links.advisingCall} target="_blank" rel="noopener" className="btn btn-primary">Book your free athlete advising call <Arrow /></a>
           </div>
