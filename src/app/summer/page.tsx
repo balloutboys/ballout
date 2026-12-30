@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import VSL from "@/components/VSL";
 import { Checks, CtaBand, Faq } from "@/components/Blocks";
+import { Arrow } from "@/components/Icons";
 import { site } from "@/site.config";
 import Testimonials from "@/components/Testimonials";
 
@@ -11,12 +13,24 @@ export const metadata: Metadata = {
 
 export default function SummerPage() {
   const s = site.summer;
+  const open = s.bookingOpen;
   const details = [
     { k: "Dates", v: s.dates },
     { k: "Who", v: s.ages },
     { k: "Where", v: s.location },
-    { k: "Book", v: s.price },
+    { k: open ? "Book" : "Registration", v: open ? s.price : "Closed for now" },
   ];
+  const how = open
+    ? [
+        { t: "Book your free call", d: "A free strategy call with Coach Ned to cover your goals and how our development system works. This call is for fit\u2014acceptance isn\u2019t guaranteed." },
+        { t: "Lock in your spot", d: "If it\u2019s a fit, we go over the program and pricing and reserve your athlete\u2019s spot." },
+        { t: "Start training", d: `${s.dates}: small groups, real coaching, and a stronger athlete by fall.` },
+      ]
+    : [
+        { t: "Registration closed", d: "Summer program registration is closed for now." },
+        { t: "Join the membership", d: "Train year-round with BallOutBoys while summer registration is closed." },
+        { t: "Keep building", d: `${s.dates} is the summer window. Membership keeps athletes developing until then.` },
+      ];
   return (
     <>
       <section className="page-head" style={{ paddingBottom: 80 }}>
@@ -32,11 +46,7 @@ export default function SummerPage() {
           <div className="how reveal">
             <p className="eyebrow" style={{ justifyContent: "center" }}>How it works</p>
             <ol className="how-steps">
-              {[
-                { t: "Book your free call", d: "A free strategy call with Coach Ned to cover your goals and how our development system works. This call is for fit\u2014acceptance isn\u2019t guaranteed." },
-                { t: "Lock in your spot", d: "If it\u2019s a fit, we go over the program and pricing and reserve your athlete\u2019s spot." },
-                { t: "Start training", d: `${s.dates}: small groups, real coaching, and a stronger athlete by fall.` },
-              ].map((x, i) => (
+              {how.map((x, i) => (
                 <li key={x.t} className="card"><span className="num">0{i + 1}</span><div><h3>{x.t}</h3><p>{x.d}</p></div></li>
               ))}
             </ol>
@@ -46,13 +56,13 @@ export default function SummerPage() {
 
       <section className="section" id="reserve">
         <div className="wrap">
-          <div className="center stack reveal" style={{ marginBottom: 32 }}>
-            <span className="eyebrow">Reserve your spot</span>
-            <h2 className="h-lg">Lock in <span className="accent">summer {s.year}</span></h2>
-            <p className="lead">{s.bookingOpen ? <>Pick a time below to reserve your athlete&rsquo;s spot and get the full schedule.</> : <>Booking for summer {s.year} opens in {s.opensLabel}. Spots are limited, so check back then.</>}</p>
-          </div>
-          {s.bookingOpen ? (
+          {open ? (
             <>
+              <div className="center stack reveal" style={{ marginBottom: 32 }}>
+                <span className="eyebrow">Reserve your spot</span>
+                <h2 className="h-lg">Lock in <span className="accent">summer {s.year}</span></h2>
+                <p className="lead">Pick a time below to reserve your athlete&rsquo;s spot and get the full schedule.</p>
+              </div>
               <div className="embed-frame">
                 <iframe src={`${site.links.summerSignup}?hide_gdpr_banner=1&primary_color=1763c9`} title="Reserve a summer program spot" loading="lazy" style={{ minHeight: 760 }} />
               </div>
@@ -61,11 +71,12 @@ export default function SummerPage() {
               </p>
             </>
           ) : (
-            <div className="card center stack reveal" style={{ maxWidth: 640, margin: "0 auto", padding: 32 }}>
-              <h3 className="h-md">Booking opens in {s.opensLabel}</h3>
-              <p className="muted">The free strategy call calendar for summer {s.year} goes live in {s.opensLabel}. Follow us so you know the moment it opens.</p>
-              <div className="btn-row" style={{ justifyContent: "center" }}>
-                <a href={site.social.instagram} target="_blank" rel="noopener" className="btn btn-primary">Follow on Instagram</a>
+            <div className="center stack reveal" style={{ maxWidth: 720, margin: "0 auto" }}>
+              <span className="eyebrow">Registration</span>
+              <h2 className="h-lg">Summer program registration is <span className="accent">closed for now.</span></h2>
+              <p className="lead">Join our membership instead.</p>
+              <div className="btn-row" style={{ justifyContent: "center", marginTop: 8 }}>
+                <Link href="/membership" className="btn btn-primary">See memberships <Arrow /></Link>
               </div>
             </div>
           )}
@@ -99,10 +110,10 @@ export default function SummerPage() {
       </section>
 
       <CtaBand
-        title="Don't waste your summer."
-        lead={`${s.spots}. Reserve your spot for Summer ${s.year}.`}
-        primary={{ href: "#reserve", label: "Reserve my spot" }}
-        secondary={{ href: "/membership", label: "See memberships" }}
+        title={open ? "Don't waste your summer." : "Keep training this summer."}
+        lead={open ? `${s.spots}. Reserve your spot for Summer ${s.year}.` : "Summer program registration is closed for now. Join our membership instead."}
+        primary={open ? { href: "#reserve", label: "Reserve my spot" } : { href: "/membership", label: "See memberships" }}
+        secondary={open ? { href: "/membership", label: "See memberships" } : undefined}
       />
 
       <section className="section">
@@ -113,10 +124,10 @@ export default function SummerPage() {
           </div>
           <Faq items={[
             { q: "Who can join?", a: `${s.ages}. All skill levels who are ready to work.` },
-            { q: "When is it?", a: `${s.dates}, ${s.year}. Reserve your spot now and you'll get the full schedule.` },
-            { q: "How do I get started?", a: "Book your free call below and we'll walk you through the program and whether it is the right fit." },
+            { q: "When is it?", a: open ? `${s.dates}, ${s.year}. Reserve your spot now and you'll get the full schedule.` : `${s.dates}, ${s.year}. Summer program registration is closed for now.` },
+            { q: "How do I get started?", a: open ? "Book your free call below and we'll walk you through the program and whether it is the right fit." : "Summer program registration is closed for now. Join our membership instead." },
             { q: "What should my athlete bring?", a: "Glove, bat, training shoes, water and a ready-to-work attitude." },
-            { q: "Can members join?", a: "Yes. Members and non-members can both join the summer program." },
+            { q: "Can members join?", a: open ? "Yes. Members and non-members can both join the summer program." : "Summer program registration is closed for now. Members can keep training through the membership." },
           ]} />
         </div>
       </section>
