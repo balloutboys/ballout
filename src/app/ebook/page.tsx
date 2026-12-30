@@ -98,25 +98,6 @@ export default function EbookPage() {
         </div>
       </section>
 
-      {/* 5. Author */}
-      <section className="section alt">
-        <div className="wrap split">
-          <div className="reveal">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={site.coachPhoto} alt={`${site.coach}, author`} className="coach-photo" style={{ marginTop: 0 }} />
-          </div>
-          <div className="stack reveal">
-            <span className="eyebrow">About the author</span>
-            <h2 className="h-lg">{site.coach}</h2>
-            <p className="lead">After college I worked as a trainer at D-BAT in Georgia, then quit to chase pro ball, grinding through indy ball for two years. When that chapter closed, I came home and built BallOutBoys Athletics.</p>
-            <p className="muted">Today I run a baseball and softball player development program in metro Atlanta and have coached athletes into colleges, premier high schools and top travel organizations. This book is everything I wish I knew at 16.</p>
-            <div className="stats" style={{ gridTemplateColumns: "repeat(3, 1fr)", marginTop: 16, borderRadius: 12, overflow: "hidden", border: "1px solid var(--line)" }}>
-              {site.stats.slice(0, 3).map((s) => (<div className="stat" key={s.label}><div className="v">{s.value}</div><div className="l">{s.label}</div></div>))}
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* 6. Proof */}
       <Reviews ids={["steven", "jeremy", "ismael"]} title={<>Families trust <span className="accent">{site.coach}</span></>} />
 
