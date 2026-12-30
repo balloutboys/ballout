@@ -66,26 +66,6 @@ export default function SummerPage() {
         {details.map((d) => (<div className="stat" key={d.k}><div className="l" style={{ marginTop: 0, marginBottom: 6 }}>{d.k}</div><div className="v" style={{ fontSize: 26 }}>{d.v}</div></div>))}
       </div>
 
-      <section className="section">
-        <div className="wrap split">
-          <div className="stack reveal">
-            <span className="eyebrow">The program</span>
-            <h2 className="h-lg">Built to <span className="accent">transform</span> your season</h2>
-            <p className="lead">A focused summer block that builds the strength, speed and skill you&rsquo;ll carry into fall ball and next spring.</p>
-          </div>
-          <div className="reveal">
-            <Checks items={[
-              "Rotational power and bat speed development",
-              "Arm care, throwing and defensive work",
-              "Speed, agility and strength training",
-              "Pro habits: nutrition, recovery and routine",
-              "Mental game and confidence",
-              "Small groups so every athlete gets coached",
-            ]} />
-          </div>
-        </div>
-      </section>
-
       <CtaBand
         title="Don't waste your summer."
         lead={`${s.spots}. Reserve your spot for Summer ${s.year}.`}
