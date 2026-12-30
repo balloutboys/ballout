@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import VSL from "@/components/VSL";
 import Founders from "@/components/Founders";
-import Memberships from "@/components/Memberships";
 import VideoBackdrop from "@/components/VideoBackdrop";
 import Testimonials from "@/components/Testimonials";
 import { Checks, CtaBand, Faq } from "@/components/Blocks";
@@ -61,17 +60,6 @@ export default function MembershipPage() {
       </section>
 
       <Founders />
-
-      <section className="section alt" id="plans">
-        <div className="wrap">
-          <div className="center stack reveal" style={{ marginBottom: 40 }}>
-            <span className="eyebrow">Plans</span>
-            <h2 className="h-lg">Pick your <span className="accent">membership</span></h2>
-            <p className="lead">Pick a plan, then book your free athlete advising call to get started.</p>
-          </div>
-          <Memberships />
-        </div>
-      </section>
 
       <Testimonials title={<>Real athletes. <span className="accent">Real results.</span></>} />
 
