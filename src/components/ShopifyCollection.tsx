@@ -92,6 +92,7 @@ export default function ShopifyMerch() {
 
   return (
     <div>
+      <p className="col-hint" style={{ padding: "0 0 18px" }}>Tap a category below to see the gear.</p>
       <div className="col-tabs" role="tablist" aria-label="Collections">
         {collections.map((c, i) => (
           <button key={c.id} role="tab" aria-selected={i === active} className={`col-tab${i === active ? " on" : ""}`} onClick={() => pick(i)}>
@@ -107,9 +108,7 @@ export default function ShopifyMerch() {
         </p>
       )}
       <div ref={panel} style={{ scrollMarginTop: 90 }}>
-        {active < 0 ? (
-          <p className="col-hint">Tap a category above to see the gear.</p>
-        ) : (
+        {active < 0 ? null : (
           <div className="col-head">
             <h3>{collections[active].title}</h3>
             <a href={collections[active].url} className="btn btn-ghost btn-sm">Shop all {collections[active].title} <External /></a>
