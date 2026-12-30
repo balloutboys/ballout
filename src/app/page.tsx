@@ -2,7 +2,7 @@ import Link from "next/link";
 import HighlightReel from "@/components/HighlightReel";
 import Founders from "@/components/Founders";
 import Partners from "@/components/Partners";
-import { CtaBand, Marquee } from "@/components/Blocks";
+import { Marquee } from "@/components/Blocks";
 import { Arrow } from "@/components/Icons";
 import { site } from "@/site.config";
 
@@ -62,12 +62,6 @@ export default function Home() {
 
       <Partners />
 
-      <CtaBand
-        title={<>Ready to <span style={{ color: "#fff" }}>ball out?</span></>}
-        lead="New to BallOutBoys? Start with a free athlete advising call, or join our free Skool community."
-        primary={{ href: links.advisingCall, label: "Book your free athlete advising call", external: true }}
-        secondary={{ href: links.skool, label: "Join our free Skool community", external: true }}
-      />
     </>
   );
 }
