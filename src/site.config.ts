@@ -112,7 +112,7 @@ export const site = {
   /** Vertical (phone) clips. They show as tall tiles in the Highlights section only. */
   portraitClips: ["/media/highlights/cage-swing.mp4"] as string[],
 
-  /** Merch lookbook photos (merch page + home merch card). */
+  /** Merch lookbook photos (merch page). */
   merchPhotos: [
     { src: "/media/merch/athletics-tee-portrait.jpg", alt: "BallOutBoys Athletics black tee" },
     { src: "/media/merch/multicolor-tee.jpg", alt: "BallOutBoys multicolor tee" },
@@ -149,6 +149,7 @@ export const site = {
     { name: "ECS Agency", src: "/media/partners/ecs-agency.jpg", bg: "#fbfaf6" },
     { name: "The Rack", src: "/media/partners/the-rack.png", bg: "#ffffff" },
     { name: "Jayleigh's Sideline Shots", src: "/media/partners/jayleighs-sideline-shots.png", bg: "#000000" },
+    { name: "Executive Stay Co", src: "/media/partners/executive-stay-co-logo.png", bg: "#ffffff" },
   ] as { name: string; src: string; bg: string; url?: string }[],
 
   /**
