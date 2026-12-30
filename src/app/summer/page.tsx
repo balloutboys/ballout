@@ -29,6 +29,18 @@ export default function SummerPage() {
           <div style={{ maxWidth: 960, margin: "40px auto 0" }}>
             <VSL url={site.vsl.summer} title={`Watch: Summer ${s.year} Program`} />
           </div>
+          <div className="how reveal">
+            <p className="eyebrow" style={{ justifyContent: "center" }}>How it works</p>
+            <ol className="how-steps">
+              {[
+                { t: "Book your free call", d: "A free strategy call with Coach Ned to cover your goals and how our development system works. This call is for fit\u2014acceptance isn\u2019t guaranteed." },
+                { t: "Lock in your spot", d: "If it\u2019s a fit, we go over the program and pricing and reserve your athlete\u2019s spot." },
+                { t: "Start training", d: `${s.dates}: small groups, real coaching, and a stronger athlete by fall.` },
+              ].map((x, i) => (
+                <li key={x.t} className="card"><span className="num">0{i + 1}</span><div><h3>{x.t}</h3><p>{x.d}</p></div></li>
+              ))}
+            </ol>
+          </div>
           <div className="btn-row" style={{ justifyContent: "center", marginTop: 32 }}>
             <a href="#reserve" className="btn btn-primary">Reserve my spot</a>
             <a href="#details" className="btn btn-ghost">See details</a>
@@ -56,20 +68,6 @@ export default function SummerPage() {
               "Mental game and confidence",
               "Small groups so every athlete gets coached",
             ]} />
-          </div>
-        </div>
-      </section>
-
-      <section className="section alt">
-        <div className="wrap">
-          <div className="grid g3">
-            {[
-              { n: "01", t: "Reserve", d: "Lock in your spot online. Spots are limited so every athlete gets real coaching." },
-              { n: "02", t: "Train", d: "Show up, put in the work and follow the plan all summer." },
-              { n: "03", t: "Ball out", d: "Walk into the fall stronger, faster and more confident than ever." },
-            ].map((x) => (
-              <div key={x.n} className="card reveal"><div className="num">{x.n}</div><h3>{x.t}</h3><p>{x.d}</p></div>
-            ))}
           </div>
         </div>
       </section>
