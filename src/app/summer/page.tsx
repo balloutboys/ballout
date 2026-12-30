@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import VSL from "@/components/VSL";
-import { Checks, CtaBand, Faq } from "@/components/Blocks";
+import { CtaBand, Faq } from "@/components/Blocks";
 import { site } from "@/site.config";
 import Testimonials from "@/components/Testimonials";
 
