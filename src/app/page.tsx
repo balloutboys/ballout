@@ -3,7 +3,7 @@ import HighlightReel from "@/components/HighlightReel";
 import Founders from "@/components/Founders";
 import Partners from "@/components/Partners";
 import { CtaBand, Marquee } from "@/components/Blocks";
-import { Arrow, External } from "@/components/Icons";
+import { Arrow } from "@/components/Icons";
 import { site } from "@/site.config";
 
 export default function Home() {
@@ -39,13 +39,7 @@ export default function Home() {
       <Marquee words={["Ball out", "Train like a pro", "Rotational force", "Faith first", "Next level", "Metro Atlanta"]} />
 
       <section className="section">
-        <div className="wrap grid g3">
-          <a href={links.skool} target="_blank" rel="noopener" className="card hover reveal">
-            <span className="pill">Free</span>
-            <h3>The Rotational Force Blueprint</h3>
-            <p>Join the free BallOutBoys Skool community: drills, breakdowns and a team of athletes chasing the same goal.</p>
-            <span className="more">Join free <External /></span>
-          </a>
+        <div className="wrap grid g2">
           <Link href="/merch" className="card hover reveal" style={{ display: "grid", gridTemplateColumns: "1fr 96px", gap: 18, alignItems: "center" }}>
             <div>
               <span className="pill">Merch</span>
@@ -69,9 +63,9 @@ export default function Home() {
 
       <CtaBand
         title={<>Ready to <span style={{ color: "#fff" }}>ball out?</span></>}
-        lead="New to BallOutBoys? Create your account in the app or book your free athlete advising call."
-        primary={{ href: links.newClientSignup, label: "New Client Sign Up", external: true }}
-        secondary={{ href: links.clientSignIn, label: "Existing Client Login", external: true }}
+        lead="New to BallOutBoys? Start with a free athlete advising call, or join our free Skool community."
+        primary={{ href: links.advisingCall, label: "Book your free athlete advising call", external: true }}
+        secondary={{ href: links.skool, label: "Join our free Skool community", external: true }}
       />
     </>
   );
