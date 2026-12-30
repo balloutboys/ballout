@@ -60,10 +60,6 @@ export default function SummerPage() {
         </div>
       </section>
 
-      <div className="stats" id="details">
-        {details.map((d) => (<div className="stat" key={d.k}><div className="l" style={{ marginTop: 0, marginBottom: 6 }}>{d.k}</div><div className="v" style={{ fontSize: 26 }}>{d.v}</div></div>))}
-      </div>
-
       <section className="section">
         <div className="wrap split">
           <div className="stack reveal">
@@ -85,6 +81,10 @@ export default function SummerPage() {
       </section>
 
       <Testimonials title={<>Hear it from <span className="accent">them</span></>} />
+
+      <div className="stats" id="details">
+        {details.map((d) => (<div className="stat" key={d.k}><div className="l" style={{ marginTop: 0, marginBottom: 6 }}>{d.k}</div><div className="v" style={{ fontSize: 26 }}>{d.v}</div></div>))}
+      </div>
 
       <CtaBand
         title="Don't waste your summer."
