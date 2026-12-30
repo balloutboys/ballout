@@ -4,28 +4,31 @@ import Link from "next/link";
 import { booking, site } from "@/site.config";
 import { Check, External, Arrow } from "./Icons";
 
-const CATS = ["All", "Training", "Calls", "Programs"] as const;
+const ALL_CATS = ["All", "Training", "Calls", "Programs"] as const;
+// Summer booking stays hidden while its Calendly event is off (site.summer.bookingOpen).
+const options = booking.filter((b) => b.id !== "summer" || site.summer.bookingOpen);
+const CATS = ALL_CATS.filter((c) => c === "All" || options.some((b) => b.category === c));
 
 /** Booking hub: pick a category, pick a session, see details, then book through Beturr / Calendly. */
 export default function BookingApp() {
-  const [cat, setCat] = useState<(typeof CATS)[number]>("All");
-  const [id, setId] = useState(booking[0].id);
+  const [cat, setCat] = useState<(typeof ALL_CATS)[number]>("All");
+  const [id, setId] = useState(options[0].id);
 
   // Allow deep links like /book#advising
   useEffect(() => {
     const h = window.location.hash.slice(1);
-    if (booking.some((b) => b.id === h)) setId(h);
+    if (options.some((b) => b.id === h)) setId(h);
   }, []);
 
-  const list = booking.filter((b) => cat === "All" || b.category === cat);
-  const sel = booking.find((b) => b.id === id) ?? list[0];
+  const list = options.filter((b) => cat === "All" || b.category === cat);
+  const sel = options.find((b) => b.id === id) ?? list[0];
   const internal = sel.url.startsWith("/");
 
   return (
     <div className="bk">
       <div className="bk-cats" role="tablist" aria-label="Booking categories">
         {CATS.map((c) => (
-          <button key={c} role="tab" aria-selected={cat === c} className={cat === c ? "on" : ""} onClick={() => { setCat(c); const first = booking.find((b) => c === "All" || b.category === c); if (first) setId(first.id); }}>{c}</button>
+          <button key={c} role="tab" aria-selected={cat === c} className={cat === c ? "on" : ""} onClick={() => { setCat(c); const first = options.find((b) => c === "All" || b.category === c); if (first) setId(first.id); }}>{c}</button>
         ))}
       </div>
       <div className="bk-grid">
