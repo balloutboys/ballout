@@ -256,7 +256,7 @@ export const joinUrl = (id: string) => `${joinBase}${id}`;
 export const memberships: Membership[] = [
   {
     id: "238d6eaf-c852-449f-a2e7-7b07bb802330",
-    name: "12 Month Membership",
+    name: "Year Round Membership",
     blurb: "A full year of development. Best value for athletes chasing the next level.",
     body: "Twelve months of structured training: build strength in the offseason, keep it in season, and retest every 4 weeks so you can see the progress.",
     features: [
@@ -268,7 +268,7 @@ export const memberships: Membership[] = [
   },
   {
     id: "3f166ce2-636a-4e37-8ffb-94182d6e921f",
-    name: "6 Month Membership",
+    name: "In Season Membership",
     blurb: "A full season block: offseason build plus in-season maintenance.",
     body: "Six months to build your base and carry it into the season. A strong fit for athletes with one big season ahead.",
     features: [
@@ -337,7 +337,7 @@ export const booking: BookingOption[] = [
     duration: "3 one-hour sessions a week (4 once the facility opens in Feb 2027)",
     who: "Ages 13+ · in person or online",
     summary: "Year-round small-group training in strength, speed and hitting, with a retest every 4 weeks.",
-    includes: ["Groups of up to 8 athletes", "Retest every 4 weeks to track your numbers", "12 Month, 6 Month, Founders and Walk-On plans"],
+    includes: ["Groups of up to 8 athletes", "Retest every 4 weeks to track your numbers", "Year Round, In Season, Founders and Walk-On plans"],
     url: "https://beturrapp.com/join/balloutboys-athletics?package=0899e30e-0731-4cb5-944d-c53e7929b95b",
     cta: "Choose a membership",
   },
